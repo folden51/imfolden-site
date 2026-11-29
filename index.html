@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>iMf0lden — Faceit / Twitch / TikTok</title>
+<style>
+  :root{
+    --bg:#0f1216; --card:#171b22; --line:#262d38;
+    --accent:#ff4655; --accent2:#6441a5; --accent3:#00f2ea;
+    --txt:#e6edf3; --dim:#8a94a3;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:'Segoe UI',system-ui,-apple-system,sans-serif;background:var(--bg);color:var(--txt);min-height:100vh;padding:24px 16px 64px}
+  .wrap{max-width:960px;margin:0 auto}
+  header{text-align:center;margin-bottom:28px}
+  header h1{font-size:28px;letter-spacing:.5px}
+  header p{color:var(--dim);margin-top:6px;font-size:14px}
+  .grid{display:grid;grid-template-columns:1fr;gap:18px}
+  @media(min-width:640px){.grid{grid-template-columns:repeat(3,1fr)}}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;display:flex;flex-direction:column;gap:12px}
+  .card h2{font-size:18px;display:flex;align-items:center;gap:8px}
+  .dot{width:10px;height:10px;border-radius:50%;display:inline-block}
+  .dot.faceit{background:var(--accent)}
+  .dot.twitch{background:var(--accent2)}
+  .dot.tiktok{background:var(--accent3)}
+  table{width:100%;border-collapse:collapse;font-size:14px}
+  td{padding:5px 0;border-bottom:1px solid var(--line);color:var(--txt)}
+  td:first-child{color:var(--dim);width:42%}
+  tr:last-child td{border-bottom:none}
+  .stat{font-size:26px;font-weight:700;line-height:1.1}
+  .sub{font-size:12px;color:var(--dim);margin-top:2px}
+  .badge{display:inline-block;padding:2px 8px;border-radius:20px;font-size:12px;font-weight:600}
+  .b-10{background:#ff4655;color:#fff}
+  .links{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}
+  a{color:var(--accent);text-decoration:none;font-size:13px}
+  a:hover{text-decoration:underline}
+  .btn{display:inline-block;padding:8px 14px;border-radius:8px;background:var(--line);color:var(--txt);font-size:13px;font-weight:600}
+  .btn:hover{background:#30363d;text-decoration:none}
+  footer{margin-top:36px;text-align:center;color:var(--dim);font-size:12px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>iMf0lden</h1>
+    <p>Faceit · Twitch · TikTok — одна страница</p>
+  </header>
+
+  <div class="grid">
+
+    <!-- FACEIT -->
+    <section class="card">
+      <h2><span class="dot faceit"></span>Faceit</h2>
+      <div class="stat">10 <span class="badge b-10">LEVEL 10</span></div>
+      <div class="sub">CS2 · ELO 2287 (макс. 2698)</div>
+      <table>
+        <tr><td>Игра</td><td>CS2</td></tr>
+        <tr><td>ELO сейчас</td><td>2287</td></tr>
+        <tr><td>ELO максимум</td><td>2698</td></tr>
+        <tr><td>Винрейт (сезон)</td><td>50.8% · 600 матчей</td></tr>
+        <tr><td>Винрейт (30 матчей)</td><td>63%</td></tr>
+        <tr><td>K/D (сезон)</td><td>1.02</td></tr>
+        <tr><td>K/D (30 матчей)</td><td>1.05</td></tr>
+        <tr><td>ADR (сезон / 30)</td><td>15 / 15</td></tr>
+      </table>
+      <div class="links"><a class="btn" href="https://www.faceit.com/ru/players/iMf0lden" target="_blank" rel="noopener">Профиль на Faceit</a></div>
+    </section>
+
+    <!-- TWITCH -->
+    <section class="card">
+      <h2><span class="dot twitch"></span>Twitch</h2>
+      <div class="stat">46</div>
+      <div class="sub">фолловеров · канал iam_folden</div>
+      <table>
+        <tr><td>Канал</td><td>iam_folden</td></tr>
+        <tr><td>Описание</td><td>I am folden. Стримлю контру и разные игры.</td></tr>
+        <tr><td>Основная игра</td><td>CS2</td></tr>
+        <tr><td>Расписание</td><td>нет данных</td></tr>
+      </table>
+      <div class="links">
+        <a class="btn" href="https://www.twitch.tv/iam_folden" target="_blank" rel="noopener">Канал на Twitch</a>
+      </div>
+    </section>
+
+    <!-- TIKTOK -->
+    <section class="card">
+      <h2><span class="dot tiktok"></span>TikTok</h2>
+      <div class="stat">851</div>
+      <div class="sub">подписчиков · 82,5 тыс. лайков</div>
+      <table>
+        <tr><td>Подписчики</td><td>851</td></tr>
+        <tr><td>Лайки</td><td>82,5 тыс.</td></tr>
+        <tr><td>Контент</td><td>Эдиты и не более</td></tr>
+        <tr><td>Популярные видео</td><td>в закрепе профиля (ссылки не присланы)</td></tr>
+      </table>
+      <div class="links"><a class="btn" href="https://www.tiktok.com/@lowertm1" target="_blank" rel="noopener">Профиль в TikTok</a></div>
+    </section>
+
+  </div>
+
+  <footer>Данные статичны: обновляются вручную, когда вы присылаете новые цифры.</footer>
+</div>
+</body>
+</html>
